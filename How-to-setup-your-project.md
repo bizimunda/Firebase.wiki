@@ -24,6 +24,8 @@ Then in build.gradle(Module:app) file, paste this code at the bottom of the last
 From here you have to go to your firebase Console. Open the project you want to work on.
 Next to the Overview you will see a gear button, click on it and then click on project setting. Scroll down to "your app" section, click on Add apps and here you have to copy your Android's package name in the "package name" field.
 
+You will find "google-services.json" file on each Firebase project. Download it and add to your android's project on your developer environment. Make sure that "google-services.json" file is in the "app" directory because otherwise it will not work.
+
 
 Now it depends on your project what kind of project you want to work on. Because at firebase you have several [libraries](https://firebase.google.com/docs/android/setup).
 If you want to work with database and with authentication then you have to paste these libraries reference in build.gradle(Module:app) file under the last block of dependencies.
